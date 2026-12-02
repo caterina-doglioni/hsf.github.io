@@ -57,6 +57,7 @@
                   <li><a href="{{ site.baseurl }}/projects/guidelines.html">Projects and Software Guidelines</a></li>
                   <li><a href="{{ site.baseurl }}/projects/projects.html">Affiliated Projects</a></li>
                   <li><a href="{{ site.baseurl }}/projects/badges.html">Affiliate Badges</a></li>
+                  <li><a href="{{ site.baseurl }}/projects/ai-assisted-coding-guidelines.html">AI-assisted coding guidelines</a></li>
                 </ul>
             </li>
           </ul>
