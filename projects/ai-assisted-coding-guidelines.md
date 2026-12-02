@@ -5,9 +5,27 @@ layout: plain
 ---
 
 <style>
-  /* Page-specific styles: apply only inside .ai-guidelines on this page. */
-  .ai-guidelines h2 { font-size: 24px; }
-  .ai-guidelines h3 { font-size: 19px; }
+  /* Page-specific styles: this block only loads on this page.
+     Colours come from css/hsf.css: #555555 (navbar grey), #cc5555 (link red),
+     #f39c12 (hover/announcement orange, used for accents only: low contrast as text). */
+  .blog-title { font-size: 32px; }
+  .ai-guidelines { font-size: 14.5px; }
+  .ai-guidelines h1 {
+    font-size: 26px;
+    color: #555555;
+    padding-bottom: 6px;
+    border-bottom: 3px solid #f39c12;
+  }
+  /* Guidelines: italic, red, with an orange side bar */
+  .ai-guidelines h2 {
+    font-size: 19px;
+    font-style: italic;
+    line-height: 1.4;
+    color: #cc5555;
+    padding-left: 12px;
+    border-left: 4px solid #f39c12;
+  }
+  .ai-guidelines h3 { font-size: 16.5px; color: #555555; font-weight: bold; }
 
   /* Drop-downs: Bootstrap 3 sets summary to display:block, which hides the
      browser's own arrow, so draw one that rotates when the section opens. */
@@ -17,7 +35,8 @@ layout: plain
     content: "\25B8"; /* ▸ */
     display: inline-block;
     width: 1em;
-    font-size: 19px;
+    font-size: 15px;
+    color: #f39c12;
     transition: transform 0.15s ease-in-out;
   }
   .ai-guidelines details[open] > summary::before { transform: rotate(90deg); }
