@@ -25,7 +25,7 @@ layout: plain
     padding-left: 12px;
     border-left: 4px solid #f39c12;
   }
-  .ai-guidelines h3 { font-size: 16.5px; color: #555555; font-weight: bold; }
+  .ai-guidelines h3 { font-size: 15px; color: #555555; font-weight: bold; }
 
   /* Drop-downs: Bootstrap 3 sets summary to display:block, which hides the
      browser's own arrow, so draw one that rotates when the section opens. */
@@ -35,7 +35,7 @@ layout: plain
     content: "\25B8"; /* ▸ */
     display: inline-block;
     width: 1em;
-    font-size: 15px;
+    font-size: 13px;
     color: #f39c12;
     transition: transform 0.15s ease-in-out;
   }
