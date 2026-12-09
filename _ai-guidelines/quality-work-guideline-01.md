@@ -5,7 +5,7 @@ area_title: "Get more quality work done"
 order: 1
 ---
 
-## Think of yourself as the architect: the context and intent in your prompts and documentation should be yours, and made clear to both humans and coding agents.
+## The context and intent in your prompts and documentation should be yours, and made clear to both humans and coding agents.
 
 *Principles: Human accountability · Verifiability and independent acceptance · Transparency, disclosure and provenance · Capability preservation*
 
