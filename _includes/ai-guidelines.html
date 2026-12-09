@@ -1,0 +1,18 @@
+{% comment %}
+  Lists all AI-assisted coding guidelines (files in _ai-guidelines/), grouped
+  by topical area. Areas and guidelines appear in order of the guidelines'
+  `order` numbers. The files are generated from the authors' drafts.
+{% endcomment %}
+{% assign guidelines = site.ai-guidelines | sort: "order" %}
+{% assign areas = guidelines | map: "area" | uniq %}
+{% for area in areas %}
+{% assign in_area = guidelines | where: "area", area %}
+<h1 id="area-{{ area }}">{{ in_area.first.area_title }}</h1>
+{% for guideline in in_area %}
+<div class="guideline" markdown="1">
+
+{{ guideline.content }}
+
+</div>
+{% endfor %}
+{% endfor %}

@@ -12,6 +12,8 @@ plugins:
   - jekyll-sitemap
   - jekyll-redirect-from
 collections:
+  ai-guidelines:
+    output: false   # shown on projects/ai-assisted-coding-guidelines.html, not as pages
   activities:
     output: true
     permalink: /activities/:title.html
