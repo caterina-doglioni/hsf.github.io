@@ -4,8 +4,10 @@ Thank you for your interest in contributing to the HSF website.
 
 Contributions of all sizes are welcome, including documentation improvements, typo fixes, bug fixes, and new content. For significant changes or new features, please open an issue first to discuss your proposal before starting work.
 
-## Due diligence
+Our community guidelines for the use of GenAI can be found at [this link](https://hepsoftwarefoundation.org/projects/ai-assisted-coding-guidelines.html). While they are meant to be a starting point for software projects adopting them, we expect contributors to the HSF website to read them and follow them.
 
+## Due diligence
+:
 Any contribution should be fully understood by you, so, please:
 - review and understand all content before submitting it - AI generated or not;
 - helpfully disclose the use of AI in your pull request (PR) when appropriate;

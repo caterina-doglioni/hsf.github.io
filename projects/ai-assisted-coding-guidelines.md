@@ -93,13 +93,16 @@ layout: plain
 
 # Preamble
 
-This is a living document, meaning that it will be updated regularly (on the HSF Github).
+These guidelines are meant as a shared starting point for responsible use of AI-assisted coding tools within our communities, kicked off by the [HEP Software Foundation](https://hepsoftwarefoundation.org/) and the [EuCAIF FAIR and Sustainable Working Group](https://eucaif.org/working-groups/) (see the acknowledgements for further contributions) and built together with members of our community.
+These guidelines are community-driven, and are both inspired and complemented by various published resources provided below.
 
-The guidelines are meant as a shared starting point, rather than a set of rules.
+These guidelines are not to be taken as a set of rules. 
+It is up to software project or experiment to decide if/how they want to approach each of the presented topical areas based on their own shared norms and priorities.
+Similarly, it is up to software projects and experiments to decide if/how to implement any of these guidelines directly to fit their use, whilst ideally also providing feedback and examples of use to the curators (listed at the end of this preamble) to expand our perspective.
 
-Each software project or experiment can reflect on the topical areas covered below, and decide how they want to approach guidelines within these areas based on shared norms and priorities.
+This is a living document, meaning that it will be updated regularly. Issues/feedback can be posted on [the HSF Github](https://github.com/HSF/hsf.github.io).
 
-The guidelines in each topical area can be used directly as well, but it is up to software projects and experiments to decide how and what to implement, ideally providing feedback to expand the HSF’s perspective.
+These guidelines do not cover **security**, **privacy** and **legal matters** - software projects should defer to guidelines of their institution, laboratory and collaboration for these aspects. For CERN, you can consult the [CERN Security Principles when using AI Tools](https://security.web.cern.ch/rules/en/ai-tools.shtml) and the resources from the [OWASP GenAI Security Project](https://genai.owasp.org/resources/), the [CERN rules on Privacy and AI](https://privacy.web.cern.ch/data-privacy-practice/artificial-intelligence-ai/), and [General considerations on AI Coding tools](https://ai-coding-tools.docs.cern.ch/considerations/).
 
 <details markdown="1">
 <summary><h3>Guiding principles</h3></summary>
@@ -131,14 +134,14 @@ These guidelines draw on the input and discussions of:
 * the [Interexperiment ML working group at CERN](https://iml.web.cern.ch/);
 * the [EVERSE project](https://everse.software/) and the [RSQKit](https://everse.software/RSQKit/) in particular;
 * the recent ["Towards a National-Scale AI Collaboration in HEP" US blueprint workshop](https://indico.flatironinstitute.org/event/4120/);
-* the in-person and remote participants of the [WLCG/HSF Workshop](https://indico.cern.ch/event/1655190/);
+* the in-person and remote participants of the [2026 WLCG/HSF Workshop](https://indico.cern.ch/event/1655190/timetable/?view=standard#b-693173-parallel-session-inte);
 * the participants of the joint meeting "Responsible Research Computing and AI-Assisted Software Development" at the University of Manchester, organised by the [C++ Users Group](https://research-it.manchester.ac.uk/news/2025/06/24/launch-of-the-c-user-group/) and [Green Compute for Research @UoM](https://research-it.manchester.ac.uk/news/2026/02/03/green-compute-for-research-uom/) within the [CaDiR community](https://research-it.manchester.ac.uk/building-communities/).
 
 These acknowledgements recognise contributions to the discussion. The guidelines themselves are the curators' synthesis, and the groups named have not necessarily endorsed every point.
 
 #### Curators
 
-Caterina Doglioni and Claire Antel, with input from Tobias Fitschen, Nicole Skidmore, Michael Sparks and Michel Villanueva-Perez.
+Caterina Doglioni and Claire Antel, with input from Tobias Fitschen, Nicole Skidmore, Michael Sparks and Michel Hernandez Villanueva.
 
 #### AI declaration
 
